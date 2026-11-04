@@ -1,0 +1,11 @@
+[2,5,1] seed=0 G= 3  train=2.207e-03  test=2.592e-03  |grad|=6.67e-05
+[2,5,1] seed=0 G= 5  train=1.011e-03  test=1.344e-03  |grad|=8.68e-06
+[2,5,1] seed=0 G=10  train=3.375e-04  test=4.934e-04  |grad|=3.81e-06
+[2,5,1] seed=0 G=20  train=2.796e-04  test=8.776e-04  |grad|=4.80e-06
+[2,5,1] seed=0 G=50  train=1.753e-04  test=1.288e-03  |grad|=4.76e-06
+[2,5,1] seed=1 G= 3  train=1.043e-03  test=1.273e-03  |grad|=5.07e-06
+[2,5,1] seed=1 G= 5  train=3.988e-04  test=4.891e-04  |grad|=3.23e-06
+[2,5,1] seed=1 G=10  train=1.808e-04  test=2.336e-04  |grad|=2.62e-06
+[2,5,1] seed=1 G=20  train=1.458e-04  test=2.642e-04  |grad|=1.26e-06
+[2,5,1] seed=1 G=50  train=2.016e-04  test=2.963e-03  |grad|=2.66e-06
+D1_DONE

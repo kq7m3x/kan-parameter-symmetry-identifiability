@@ -1,0 +1,23 @@
+runs: 80   torch 2.15.0+cu132   python 3.13.18
+label 'good' = test RMSE < 0.05 (post-hoc, descriptive only)
+
+[2,5,1] G= 3: good 10/10  final out-full mean good 0.0041  bad nan  | final out-core mean good 0.240 bad nan
+[2,5,1] G= 5: good 10/10  final out-full mean good 0.0000  bad nan  | final out-core mean good 0.107 bad nan
+[2,5,1] G=10: good 10/10  final out-full mean good 0.0009  bad nan  | final out-core mean good 0.023 bad nan
+[2,5,1] G=20: good 10/10  final out-full mean good 0.0018  bad nan  | final out-core mean good 0.010 bad nan
+[2,1,1] G= 3: good 3/10  final out-full mean good 0.0000  bad 0.0769  | final out-core mean good 0.438 bad 0.525
+[2,1,1] G= 5: good 5/10  final out-full mean good 0.0000  bad 0.0204  | final out-core mean good 0.147 bad 0.272
+[2,1,1] G=10: good 6/10  final out-full mean good 0.0000  bad 0.0638  | final out-core mean good 0.045 bad 0.358
+[2,1,1] G=20: good 2/10  final out-full mean good 0.0000  bad 0.0320  | final out-core mean good 0.030 bad 0.106
+
+[2,1,1] runs labelled 'bad' with final outside_full_support_fraction == 0:
+  G=10 seed 2: test RMSE 0.541, |grad| 0.000, out-core 0.252, hidden [-1.236, 1.357]
+  G=10 seed 4: test RMSE 0.541, |grad| 0.000, out-core 0.252, hidden [-1.236, 1.357]
+  G=20 seed 1: test RMSE 0.413, |grad| 0.000, out-core 0.117, hidden [-1.038, 1.175]
+  G=20 seed 3: test RMSE 0.599, |grad| 0.000, out-core 0.009, hidden [-1.023, 0.991]
+  G=20 seed 4: test RMSE 0.573, |grad| 0.002, out-core 0.022, hidden [-1.058, 0.583]
+  G=20 seed 5: test RMSE 0.769, |grad| 0.008, out-core 0.000, hidden [-0.987, 0.634]
+  G= 3 seed 7: test RMSE 0.791, |grad| 0.437, out-core 0.000, hidden [-0.987, 0.840]
+  G= 3 seed 8: test RMSE 0.820, |grad| 0.000, out-core 0.573, hidden [-1.605, 2.590]
+  G= 5 seed 5: test RMSE 0.580, |grad| 0.237, out-core 0.378, hidden [-1.322, 1.302]
+  G= 5 seed 6: test RMSE 0.566, |grad| 0.002, out-core 0.486, hidden [-1.387, 1.893]

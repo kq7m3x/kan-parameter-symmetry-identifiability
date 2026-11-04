@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large model checkpoints (keep raw numeric outputs, not weights)
+*.pt
+*.pth
+
+# Keep run logs under results/
+!results/**/*.log

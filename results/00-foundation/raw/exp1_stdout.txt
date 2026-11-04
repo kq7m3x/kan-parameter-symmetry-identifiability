@@ -1,0 +1,32 @@
+== Part 1: basis checks ==
+  k                                        1
+  G                                        5
+  num_basis                                6
+  partition_of_unity_max_err_on_[lo,hi)    1.1102230246251565e-16
+  min_value                                0.0
+  local_support_max_violation              0.0
+  sum_at_right_endpoint_x=hi               1.0
+
+  k                                        3
+  G                                        5
+  num_basis                                8
+  partition_of_unity_max_err_on_[lo,hi)    3.3306690738754696e-16
+  min_value                                0.0
+  local_support_max_violation              0.0
+  sum_at_right_endpoint_x=hi               0.9999999999999999
+
+== Part 2: gradient check (float64, max over coefficients) ==
+  k = 1, G = 5, N = 200, w_b = 0.5, w_s = 1.0, seed = 0
+    autograd vs analytic                  abs = 2.22e-16  rel = 6.21e-16
+    central diff vs analytic   h = 1e-03  abs = 5.61e-14  rel = 3.87e-13
+    central diff vs analytic   h = 1e-04  abs = 3.60e-13  rel = 4.70e-12
+    central diff vs analytic   h = 1e-05  abs = 5.23e-12  rel = 6.26e-11
+    central diff vs analytic   h = 1e-06  abs = 1.12e-10  rel = 6.61e-10
+
+  k = 3, G = 5, N = 200, w_b = 0.5, w_s = 1.0, seed = 0
+    autograd vs analytic                  abs = 2.78e-16  rel = 8.53e-16
+    central diff vs analytic   h = 1e-03  abs = 6.90e-14  rel = 1.83e-11
+    central diff vs analytic   h = 1e-04  abs = 4.31e-13  rel = 8.90e-11
+    central diff vs analytic   h = 1e-05  abs = 7.04e-12  rel = 4.48e-10
+    central diff vs analytic   h = 1e-06  abs = 5.12e-11  rel = 4.24e-09
+

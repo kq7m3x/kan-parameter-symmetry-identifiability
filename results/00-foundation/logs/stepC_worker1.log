@@ -1,0 +1,61 @@
+[2,5,1] G=20 seed=0  train=6.012e-04  test=2.456e-03  |grad|=6.12e-06  out-of-grid=0.011  nan=False  107.8s
+[2,5,1] G=20 seed=1  train=4.182e-04  test=1.133e-03  |grad|=7.11e-06  out-of-grid=0.000  nan=False  105.8s
+[2,5,1] G=20 seed=2  train=3.482e-04  test=5.170e-04  |grad|=5.73e-06  out-of-grid=0.002  nan=False  106.2s
+[2,5,1] G=20 seed=3  train=4.702e-04  test=7.142e-04  |grad|=6.85e-06  out-of-grid=0.012  nan=False  104.0s
+[2,5,1] G=20 seed=4  train=3.416e-04  test=5.498e-04  |grad|=3.04e-06  out-of-grid=0.006  nan=False  101.6s
+[2,5,1] G=20 seed=5  train=6.929e-04  test=3.977e-03  |grad|=6.14e-05  out-of-grid=0.001  nan=False  91.1s
+[2,5,1] G=20 seed=6  train=9.038e-04  test=7.835e-03  |grad|=1.14e-05  out-of-grid=0.000  nan=False  90.5s
+[2,5,1] G=20 seed=7  train=4.208e-04  test=1.163e-03  |grad|=6.95e-06  out-of-grid=0.006  nan=False  94.0s
+[2,5,1] G=20 seed=8  train=3.826e-04  test=8.789e-04  |grad|=5.76e-06  out-of-grid=0.000  nan=False  96.5s
+[2,5,1] G=20 seed=9  train=5.357e-04  test=1.554e-03  |grad|=3.34e-06  out-of-grid=0.059  nan=False  93.6s
+[2,5,1] G= 3 seed=0  train=2.207e-03  test=2.592e-03  |grad|=6.67e-05  out-of-grid=0.191  nan=False  34.3s
+[2,5,1] G= 3 seed=1  train=1.043e-03  test=1.273e-03  |grad|=5.07e-06  out-of-grid=0.206  nan=False  36.0s
+[2,5,1] G= 3 seed=2  train=1.386e-03  test=1.512e-03  |grad|=9.48e-06  out-of-grid=0.222  nan=False  35.6s
+[2,5,1] G= 3 seed=3  train=1.394e-03  test=1.663e-03  |grad|=8.63e-05  out-of-grid=0.203  nan=False  35.0s
+[2,5,1] G= 3 seed=4  train=1.208e-03  test=1.430e-03  |grad|=8.33e-06  out-of-grid=0.279  nan=False  36.0s
+[2,5,1] G= 3 seed=5  train=1.054e-03  test=1.228e-03  |grad|=4.36e-06  out-of-grid=0.204  nan=False  34.2s
+[2,5,1] G= 3 seed=6  train=1.527e-03  test=1.727e-03  |grad|=1.12e-05  out-of-grid=0.288  nan=False  35.3s
+[2,5,1] G= 3 seed=7  train=1.384e-03  test=1.673e-03  |grad|=5.42e-06  out-of-grid=0.174  nan=False  34.1s
+[2,5,1] G= 3 seed=8  train=1.112e-03  test=1.258e-03  |grad|=5.08e-06  out-of-grid=0.256  nan=False  34.2s
+[2,5,1] G= 3 seed=9  train=1.766e-03  test=2.093e-03  |grad|=7.21e-06  out-of-grid=0.377  nan=False  35.5s
+[2,1,1] G= 3 seed=0  train=1.675e-02  test=1.623e-02  |grad|=1.83e-06  out-of-grid=0.998  nan=False  18.5s
+[2,1,1] G= 3 seed=1  train=1.523e-02  test=1.516e-02  |grad|=3.36e-06  out-of-grid=0.152  nan=False  18.0s
+[2,1,1] G= 3 seed=2  train=1.523e-02  test=1.515e-02  |grad|=3.76e-06  out-of-grid=0.163  nan=False  17.5s
+[2,1,1] G= 3 seed=3  train=5.751e-01  test=5.566e-01  |grad|=5.29e-03  out-of-grid=0.509  nan=False  17.2s
+[2,1,1] G= 3 seed=4  train=6.286e-01  test=6.300e-01  |grad|=5.68e-04  out-of-grid=0.590  nan=False  18.8s
+[2,1,1] G= 3 seed=5  train=5.666e-01  test=5.431e-01  |grad|=1.40e-03  out-of-grid=0.667  nan=False  17.6s
+[2,1,1] G= 3 seed=6  train=5.662e-01  test=5.432e-01  |grad|=9.95e-03  out-of-grid=0.667  nan=False  18.6s
+[2,1,1] G= 3 seed=7  train=7.694e-01  test=7.911e-01  |grad|=4.37e-01  out-of-grid=0.000  nan=False  19.1s
+[2,1,1] G= 3 seed=8  train=8.274e-01  test=8.204e-01  |grad|=3.15e-04  out-of-grid=0.573  nan=False  17.7s
+[2,1,1] G= 3 seed=9  train=5.667e-01  test=5.432e-01  |grad|=5.28e-04  out-of-grid=0.669  nan=False  18.3s
+[2,1,1] G= 5 seed=0  train=6.081e-03  test=6.062e-03  |grad|=3.30e-06  out-of-grid=0.447  nan=False  20.1s
+[2,1,1] G= 5 seed=1  train=2.187e-02  test=2.126e-02  |grad|=3.42e-05  out-of-grid=0.000  nan=False  18.5s
+[2,1,1] G= 5 seed=2  train=6.037e-03  test=6.093e-03  |grad|=5.31e-06  out-of-grid=0.060  nan=False  19.5s
+[2,1,1] G= 5 seed=3  train=5.681e-01  test=5.558e-01  |grad|=8.99e-01  out-of-grid=0.113  nan=False  19.7s
+[2,1,1] G= 5 seed=4  train=5.768e-01  test=5.597e-01  |grad|=1.47e-03  out-of-grid=0.206  nan=False  18.1s
+[2,1,1] G= 5 seed=5  train=5.778e-01  test=5.804e-01  |grad|=2.37e-01  out-of-grid=0.378  nan=False  19.5s
+[2,1,1] G= 5 seed=6  train=5.677e-01  test=5.659e-01  |grad|=2.31e-03  out-of-grid=0.486  nan=False  20.0s
+[2,1,1] G= 5 seed=7  train=6.026e-03  test=6.073e-03  |grad|=3.38e-06  out-of-grid=0.123  nan=False  19.3s
+[2,1,1] G= 5 seed=8  train=6.082e-01  test=5.932e-01  |grad|=4.01e-05  out-of-grid=0.178  nan=False  20.0s
+[2,1,1] G= 5 seed=9  train=6.074e-03  test=6.098e-03  |grad|=3.87e-06  out-of-grid=0.107  nan=False  21.7s
+[2,1,1] G=10 seed=0  train=2.060e-02  test=1.959e-02  |grad|=1.71e-02  out-of-grid=0.000  nan=False  22.6s
+[2,1,1] G=10 seed=1  train=1.153e-03  test=1.296e-03  |grad|=2.28e-05  out-of-grid=0.164  nan=False  23.3s
+[2,1,1] G=10 seed=2  train=4.142e-01  test=5.408e-01  |grad|=8.59e-05  out-of-grid=0.252  nan=False  25.5s
+[2,1,1] G=10 seed=3  train=4.089e-01  test=5.551e-01  |grad|=1.36e-05  out-of-grid=0.486  nan=False  22.7s
+[2,1,1] G=10 seed=4  train=4.142e-01  test=5.409e-01  |grad|=2.22e-04  out-of-grid=0.252  nan=False  22.5s
+[2,1,1] G=10 seed=5  train=6.343e-04  test=6.429e-04  |grad|=9.28e-06  out-of-grid=0.000  nan=False  23.4s
+[2,1,1] G=10 seed=6  train=4.234e-04  test=4.473e-04  |grad|=6.47e-06  out-of-grid=0.010  nan=False  22.0s
+[2,1,1] G=10 seed=7  train=6.626e-04  test=7.660e-04  |grad|=1.38e-05  out-of-grid=0.074  nan=False  23.5s
+[2,1,1] G=10 seed=8  train=8.785e-04  test=9.823e-04  |grad|=7.27e-06  out-of-grid=0.019  nan=False  25.2s
+[2,1,1] G=10 seed=9  train=6.040e-01  test=6.020e-01  |grad|=3.47e-06  out-of-grid=0.442  nan=False  22.1s
+[2,1,1] G=20 seed=0  train=5.805e-01  test=8.119e-01  |grad|=3.42e-04  out-of-grid=0.108  nan=False  26.1s
+[2,1,1] G=20 seed=1  train=2.768e-01  test=4.128e-01  |grad|=5.61e-06  out-of-grid=0.117  nan=False  26.9s
+[2,1,1] G=20 seed=2  train=2.886e-01  test=4.310e-01  |grad|=3.98e-04  out-of-grid=0.308  nan=False  26.3s
+[2,1,1] G=20 seed=3  train=4.979e-01  test=5.986e-01  |grad|=7.58e-06  out-of-grid=0.009  nan=False  25.8s
+[2,1,1] G=20 seed=4  train=4.822e-01  test=5.734e-01  |grad|=1.99e-03  out-of-grid=0.022  nan=False  24.8s
+[2,1,1] G=20 seed=5  train=5.609e-01  test=7.687e-01  |grad|=8.39e-03  out-of-grid=0.000  nan=False  25.0s
+[2,1,1] G=20 seed=6  train=3.437e-01  test=4.780e-01  |grad|=1.07e-05  out-of-grid=0.096  nan=False  26.8s
+[2,1,1] G=20 seed=7  train=2.647e-04  test=3.136e-04  |grad|=6.80e-06  out-of-grid=0.030  nan=False  27.0s
+[2,1,1] G=20 seed=8  train=4.707e-01  test=6.702e-01  |grad|=5.21e-05  out-of-grid=0.186  nan=False  29.3s
+[2,1,1] G=20 seed=9  train=6.299e-04  test=8.473e-04  |grad|=6.17e-06  out-of-grid=0.031  nan=False  28.2s
+WORKER1_DONE

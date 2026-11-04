@@ -1,0 +1,111 @@
+{
+  "env": {
+    "torch": "2.14.1+cu130",
+    "python": "3.13.16",
+    "dtype": "torch.float64",
+    "device": "cpu",
+    "seed": 0
+  },
+  "basis": [
+    {
+      "k": 1,
+      "G": 5,
+      "num_basis": 6,
+      "partition_of_unity_max_err_on_[lo,hi)": 1.1102230246251565e-16,
+      "min_value": 0.0,
+      "local_support_max_violation": 0.0,
+      "sum_at_right_endpoint_x=hi": 1.0
+    },
+    {
+      "k": 3,
+      "G": 5,
+      "num_basis": 8,
+      "partition_of_unity_max_err_on_[lo,hi)": 3.3306690738754696e-16,
+      "min_value": 0.0,
+      "local_support_max_violation": 0.0,
+      "sum_at_right_endpoint_x=hi": 0.9999999999999999
+    }
+  ],
+  "gradient_check": [
+    {
+      "k": 1,
+      "G": 5,
+      "N": 200,
+      "w_b": 0.5,
+      "w_s": 1.0,
+      "seed": 0,
+      "rows": [
+        {
+          "compare": "autograd vs analytic",
+          "h": null,
+          "abs_err": 2.220446049250313e-16,
+          "rel_err": 6.209774743144002e-16
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 0.001,
+          "abs_err": 5.612177389480166e-14,
+          "rel_err": 3.86591770757235e-13
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 0.0001,
+          "abs_err": 3.6029512706647893e-13,
+          "rel_err": 4.698398949542183e-12
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 1e-05,
+          "abs_err": 5.2337023603854504e-12,
+          "rel_err": 6.26094868415959e-11
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 1e-06,
+          "abs_err": 1.117993475574508e-10,
+          "rel_err": 6.612791118090755e-10
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "G": 5,
+      "N": 200,
+      "w_b": 0.5,
+      "w_s": 1.0,
+      "seed": 0,
+      "rows": [
+        {
+          "compare": "autograd vs analytic",
+          "h": null,
+          "abs_err": 2.7755575615628914e-16,
+          "rel_err": 8.534003101691261e-16
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 0.001,
+          "abs_err": 6.900036098045348e-14,
+          "rel_err": 1.8305384332259337e-11
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 0.0001,
+          "abs_err": 4.307387779789451e-13,
+          "rel_err": 8.899611519968008e-11
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 1e-05,
+          "abs_err": 7.036760063527936e-12,
+          "rel_err": 4.4751138246001703e-10
+        },
+        {
+          "compare": "central diff vs analytic",
+          "h": 1e-06,
+          "abs_err": 5.1194631867090834e-11,
+          "rel_err": 4.241015928089029e-09
+        }
+      ]
+    }
+  ]
+}

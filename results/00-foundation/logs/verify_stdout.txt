@@ -1,0 +1,36 @@
+PASS V1 step C [2-5-1] G=3: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step C [2-5-1] G=5: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step C [2-5-1] G=10: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step C [2-5-1] G=20: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step D [2-5-1] seed 0 present
+PASS V1 step D [2-5-1] seed 1 present
+PASS V1 step D [2-5-1] seed 2 present
+PASS V1 step C [2-1-1] G=3: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step C [2-1-1] G=5: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step C [2-1-1] G=10: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step C [2-1-1] G=20: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+PASS V1 step D [2-1-1] seed 0 present
+PASS V1 step D [2-1-1] seed 1 present
+PASS V1 step D [2-1-1] seed 2 present
+PASS V2 rerun of exp1_basis_and_gradcheck.py reproduces exp1_results.json exactly (time fields excluded)
+PASS V2 rerun of check_derivation1.py reproduces check_derivation1.json exactly (time fields excluded)
+PASS V2 rerun of stepB_layer_checks.py reproduces stepB_layer_checks.json exactly (time fields excluded)
+PASS V2 rerun of exp2_1d_fitting.py reproduces exp2_results.json exactly (time fields excluded)
+PASS V3 recomputed train/test RMSE and out-of-grid fraction from saved parameters for 80 step-C runs; max relative deviation 0.0e+00
+PASS V5 re-training step C [2,1,1] G=5 seed=3 from scratch reproduces the saved record exactly
+PASS V5 re-training step C [2,5,1] G=3 seed=7 from scratch reproduces the saved record exactly
+[2,1,1] seed=0 G= 3  train=1.675e-02  test=1.623e-02  |grad|=1.83e-06
+[2,1,1] seed=0 G= 5  train=7.951e-03  test=8.351e-03  |grad|=1.64e-06
+[2,1,1] seed=0 G=10  train=5.303e-03  test=5.461e-03  |grad|=2.08e-05
+[2,1,1] seed=0 G=20  train=5.288e-03  test=5.460e-03  |grad|=5.31e-05
+[2,1,1] seed=0 G=50  train=4.923e-02  test=5.332e-02  |grad|=1.96e-02
+PASS V5 re-running step D [2,1,1] seed 0 from scratch reproduces the saved record exactly
+PASS V4 step C: no NaN in any loss curve
+PASS V4 step C: every loss curve has 200 entries
+PASS V4 step D stepD_2-1-1_seed0.json: 1000 steps recorded, no NaN
+PASS V4 step D stepD_2-1-1_seed1.json: 1000 steps recorded, no NaN
+PASS V4 step D stepD_2-1-1_seed2.json: 1000 steps recorded, no NaN
+PASS V4 step D stepD_2-5-1_seed0.json: 1000 steps recorded, no NaN
+PASS V4 step D stepD_2-5-1_seed1.json: 1000 steps recorded, no NaN
+PASS V4 step D stepD_2-5-1_seed2.json: 1000 steps recorded, no NaN
+OVERALL: PASS

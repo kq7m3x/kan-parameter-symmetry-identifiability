@@ -1,0 +1,75 @@
+{
+  "env": {
+    "torch": "2.14.1+cu130",
+    "dtype": "torch.float64",
+    "seed": 0
+  },
+  "B1_shapes": {
+    "input": [
+      7,
+      2
+    ],
+    "hidden": [
+      7,
+      5
+    ],
+    "output": [
+      7,
+      1
+    ],
+    "c_shapes": [
+      [
+        5,
+        2,
+        8
+      ],
+      [
+        1,
+        5,
+        8
+      ]
+    ],
+    "w_shapes": [
+      [
+        5,
+        2
+      ],
+      [
+        1,
+        5
+      ]
+    ]
+  },
+  "B2_max_abs_diff_vs_closed_form": 1.3253287356462806e-15,
+  "B3_gradcheck_passed": true,
+  "B3_num_params": 90,
+  "B4_manual_vs_autograd_max_abs_diff_per_layer": {
+    "k=3": [
+      1.1102230246251565e-16,
+      0.0
+    ],
+    "k=1": [
+      1.6653345369377348e-16,
+      0.0
+    ]
+  },
+  "B5_derivative_formula_vs_fd_max_abs_diff_away_from_knots": {
+    "k=1": 1.2739986843257611e-10,
+    "k=2": 1.5105849904273327e-10,
+    "k=3": 1.6984613715465002e-10
+  },
+  "B5_near_knots_expected_mismatch_for_k1": {
+    "k=1": {
+      "num_points_near_knots": 4,
+      "max_abs_diff_near_knots": 2.5
+    },
+    "k=2": {
+      "num_points_near_knots": 4,
+      "max_abs_diff_near_knots": 4.687539519654393e-06
+    },
+    "k=3": {
+      "num_points_near_knots": 4,
+      "max_abs_diff_near_knots": 1.1102396779705259e-10
+    }
+  }
+}
